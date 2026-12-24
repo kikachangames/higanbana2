@@ -51,34 +51,24 @@
 <br/>
 
 <h3>Equipe</h3>
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/air/manolo.png">
-</div>
-<div style="display:inline-block;">
+
+<img src="https://kikachangames.github.io/air/manolo.png" align="left" width="180" alt="Manolo-chan">
 <h3>Manolo-chan</h3>
-  <p>Tradução, programação e edição de imagens</p>
-</div>
-  <br/>
+<p>Tradução.<br/>
+Programação.<br/>
+Edição de imagens</p>
+<br clear="left">
 
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/higanbana2/0mateus.png">
-</div>
-<div style="display:inline-block;">
-  <h3>0Mateus</h3>
-    <p>Revisão e Quality Check</p>
-</div>
-<br/>
+<img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
+<h3>0Mateus</h3>
+<p>Revisão.<br/>
+Quality Check.</p>
+<br clear="left">
 
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/air/ceuipsolon.png">
-</div>
-<div style="display:inline-block;">
-  <h3>Ceuipsolon</h3>
-   <p>Edição de imagens</p>
-</div>
-<br/>
-</div>
+<img src="https://kikachangames.github.io/air/ceuipsolon.png" align="left" width="180" alt="Ceuipsolon">
+<h3>Ceuipsolon</h3>
+<p>Edição de imagens.</p>
+<br clear="left">
 <br/>
 
 <h3>Agradecimentos</h3>
@@ -100,6 +90,6 @@ Clique no botão abaixo para fazer o download.</p>
 <br/>
 
 <hr>
-<p><small>Última atualização: 23/03/2025.</small></p>
+<p><small>Última atualização: 24/12/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
 
