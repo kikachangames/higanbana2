@@ -52,13 +52,16 @@
 
 <h3>Equipe</h3>
 
+<div>
 <img src="https://kikachangames.github.io/air/manolo.png" align="left" width="180" alt="Manolo-chan">
 <h3>Manolo-chan</h3>
 <p>Tradução.<br/>
 Programação.<br/>
 Edição de imagens.</p>
 <br clear="left">
+</div>
 
+<div>
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
 <h3>0Mateus</h3>
 <p>Tradução de abertura.<br/>
@@ -66,11 +69,15 @@ Legendas.<br/>
 Revisão.<br/>
 Quality Check.</p>
 <br clear="left">
+</div>
 
+<div>
 <img src="https://kikachangames.github.io/air/ceuipsolon.png" align="left" width="180" alt="Ceuipsolon">
 <h3>Ceuipsolon</h3>
 <p>Edição de imagens.</p>
 <br clear="left">
+<br/>
+</div>
 <br/>
 
 <h3>Agradecimentos</h3>
