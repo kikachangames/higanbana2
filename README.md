@@ -59,8 +59,8 @@ Programação.<br/>
 Edição de imagens.</p>
 <br clear="left">
 
-<h3>0Mateus</h3>
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" align="left" width="180" alt="0Mateus">
+<h3>0Mateus</h3>
 <p> Tradução de abertura.<br/>
 Legendas.<br/>
 Revisão.<br/>
