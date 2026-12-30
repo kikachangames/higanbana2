@@ -1,5 +1,4 @@
-<h1>Higanbana no Saku Yoru ni - A Segunda Noite</h1>
-<p>Patch Pt-Br (ONscripter-EN)</p>
+<img src="https://img.shields.io/badge/Terror-8b0000" alt="Terror"> <img src="https://img.shields.io/badge/Mist%C3%A9rio-4a148c" alt="Mistério"> <img src="https://img.shields.io/badge/Sobrenatural-00695c" alt="Sobrenatural">
 <br/>
 <img src="https://kikachangames.github.io/higanbana2/higan2.jpg">
 <br/>
